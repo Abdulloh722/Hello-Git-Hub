@@ -1,1 +1,1 @@
-bu mening birinchi github sahifam va follor boling 
+bu mening birinchi github sahifam va follow boling 
